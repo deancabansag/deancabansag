@@ -1,38 +1,34 @@
 # Hi, I'm Dean 👋
 
-## About Me
-NetSuite ERP Transformation, Architecture, and Delivery Leader with 11+ years of experience designing and leading enterprise financial systems.
+I build developer tools for NetSuite and an iOS app for Apple Home. By day I'm a NetSuite ERP architect with 12+ years in enterprise financial systems, and most of what I build comes from problems I've hit on real projects.
 
-## What I Do
-- NetSuite ERP architecture & implementations
-- Finance systems integration (GL, AP, AR, Procure-to-Pay)
-- Delivery leadership & stakeholder alignment
+## Projects
 
-## Current Focus
-- Enterprise NetSuite transformations
-- M&A system integrations
-- Publishing NetSuite utility scripts
+### [NetSuite Utility Scripts](https://github.com/deancabansag/NetSuite-Utility-Scripts)
 
-## Tech Stack
-- NetSuite (SuiteScript 2.x, SuiteFlow, SuiteAnalytics)
-- SQL, REST/SOAP integrations
-- Salesforce, Boomi, Celigo
+Practical SuiteScript 2.1 utilities and sample implementations, one for each major script type: User Event, Client, Scheduled, Map/Reduce, RESTlet, Suitelet, Workflow Action and Portlet. They are written to be safe by default, with governance-aware batching, paged searches and defensive error handling.
 
-## Find Me
+`JavaScript` `SuiteScript 2.1`
+
+### [Juice for HomeKit](https://github.com/deancabansag/Juice-for-HomeKit)
+
+<img src="https://raw.githubusercontent.com/deancabansag/Juice-for-HomeKit/main/docs/screenshots/dashboard.png" width="220" alt="The Juice dashboard listing accessories that need attention">
+
+An iOS app that shows the battery level of every Apple Home accessory in one place, with alerts, time left estimates, history charts, widgets and an Apple Watch app. It is in development and not on the App Store yet. The repository has screenshots, release notes and the roadmap; the source is private.
+
+`Swift` `iOS` `watchOS`
+
+## In progress
+
+**SDF Preflight** is a VS Code extension that clears the common SuiteCloud (SDF) deploy blockers: account-specific values, manifest dependencies, scoped deploys and drift checks between accounts. Coming soon.
+
+`TypeScript` `VS Code`
+
+## Background
+
+NetSuite ERP architecture and delivery leadership across implementations, M&A system integrations and finance systems (GL, AP, AR, Procure-to-Pay). I work in SuiteScript 2.x, SuiteFlow, SuiteAnalytics, SQL and REST/SOAP integrations, alongside Salesforce, Boomi and Celigo.
+
+## Find me
+
 - Website: https://www.deanpaulcabansag.com
 - LinkedIn: https://linkedin.com/in/deancabansag
-
-<!--
-**deancabansag/deancabansag** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
