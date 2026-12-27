@@ -10,6 +10,12 @@ Practical SuiteScript 2.1 utilities and sample implementations, one for each maj
 
 `JavaScript` `SuiteScript 2.1`
 
+### [NetSuite SDF Auth](https://github.com/deancabansag/netsuite-sdf-auth)
+
+Scripts for macOS and Windows that set up machine-to-machine (OAuth 2.0 client credentials) authentication for the SuiteCloud CLI, so SDF commands run without a browser login. They create the certificate keys, register the account and work on build servers, with a step-by-step guide. It is new and not yet verified against a live NetSuite account, so try it on a sandbox first.
+
+`Shell` `PowerShell` `OAuth 2.0`
+
 ### [Juice for HomeKit](https://github.com/deancabansag/Juice-for-HomeKit)
 
 <img src="https://raw.githubusercontent.com/deancabansag/Juice-for-HomeKit/main/docs/screenshots/dashboard.png" width="220" alt="The Juice dashboard listing accessories that need attention">
