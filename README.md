@@ -10,7 +10,7 @@ Practical SuiteScript 2.1 utilities and sample implementations, one for each maj
 
 `JavaScript` `SuiteScript 2.1`
 
-### [NetSuite SDF Auth](https://github.com/deancabansag/netsuite-sdf-auth)
+### [NetSuite SuiteCloud M2M Auth](https://github.com/deancabansag/netsuite-suitecloud-m2m-auth)
 
 Scripts for macOS and Windows that set up machine-to-machine (OAuth 2.0 client credentials) authentication for the SuiteCloud CLI, so SDF commands run without a browser login. They create the certificate keys, register the account and work on build servers, with a step-by-step guide. It is new and not yet verified against a live NetSuite account, so try it on a sandbox first.
 
@@ -37,4 +37,4 @@ NetSuite ERP architecture and delivery leadership across implementations, M&A sy
 ## Find me
 
 - Website: https://www.deanpaulcabansag.com
-- LinkedIn: https://linkedin.com/in/deancabansag
+- LinkedIn: https://www.linkedin.com/in/deancabansag/
